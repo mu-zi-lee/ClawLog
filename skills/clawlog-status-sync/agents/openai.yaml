@@ -1,0 +1,4 @@
+interface:
+  display_name: "ClawLog Sync"
+  short_description: "同步任务步骤到 ClawLog，并处理 soft_stop 控制信号。"
+  default_prompt: "Use ClawLog to publish task progress updates, send heartbeat signals, and honor soft-stop requests while executing multi-step tasks."

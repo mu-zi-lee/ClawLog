@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Local runtime data
+var/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
